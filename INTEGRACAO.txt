@@ -1,0 +1,6 @@
+Este pacote é um overlay para o repositório oficial DIO Agent.
+1) Clone https://github.com/digitalinnovationone/dio-agent.git
+2) Copie o conteúdo deste ZIP para a raiz do clone, mantendo as pastas.
+3) Execute: python scripts/apply_overlay.py
+4) Execute: python -m unittest discover -s tests -v
+Consulte README.md para os passos completos.
